@@ -1,0 +1,41 @@
+# Build artifacts
+build/
+DerivedData/
+*.app
+*.ipa
+*.dSYM
+
+# Xcode
+*.xcodeproj/project.xcworkspace
+*.xcodeproj/xcuserdata
+*.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+*.xcodeproj/project.xcworkspace/xcshareddata
+*.xcodeproj/project.xcworkspace/xcuserdata
+*.xcodeproj/xcuserdata/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSBStoreData
+.desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.Tmp
+.Temp
+
+# Logs
+*.log
+logs/
+
+# User-specific settings
+*.swp
+*.swo
+*~
+
+# Swift Package Manager
+.xcode.env
+Packages/
+.build/
